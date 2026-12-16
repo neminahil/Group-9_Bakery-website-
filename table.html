@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Menu & Baking Schedule</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdf8f5;
+            color: #4a3525;
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #8b4513;
+            border-bottom: 2px solid #e6ccb2;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        th, td {
+            padding: 14px 18px;
+            text-align: left;
+            border-bottom: 1px solid #f0e6dd;
+        }
+        th {
+            background-color: #d4a373;
+            color: #ffffff;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+        tr:hover {
+            background-color: #faf3ed;
+        }
+        .price {
+            font-weight: bold;
+            color: #6f4e37;
+        }
+        .badge {
+            background-color: #faedcd;
+            color: #8b4513;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Table 1: Product & Price Menu -->
+    <h2>Bakery Menu & Prices</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Sourdough Loaf</strong></td>
+                <td><span class="badge">Artisan Bread</span></td>
+                <td>Naturally leavened crust with a soft, tangy interior</td>
+                <td class="price">Rs. 650</td>
+            </tr>
+            <tr>
+                <td><strong>Butter Croissant</strong></td>
+                <td><span class="badge">Pastry</span></td>
+                <td>Flaky, golden-brown French pastry made with pure butter</td>
+                <td class="price">Rs. 320</td>
+            </tr>
+            <tr>
+                <td><strong>Chocolate Fudge Cake</strong></td>
+                <td><span class="badge">Cakes</span></td>
+                <td>Rich dark chocolate sponge layered with silky ganache (per slice)</td>
+                <td class="price">Rs. 450</td>
+            </tr>
+            <tr>
+                <td><strong>Cinnamon Roll</strong></td>
+                <td><span class="badge">Sweet Treats</span></td>
+                <td>Warm spiced brioche swirl topped with vanilla cream cheese glaze</td>
+                <td class="price">Rs. 380</td>
+            </tr>
+            <tr>
+                <td><strong>Chicken Patties</strong></td>
+                <td><span class="badge">Savory</span></td>
+                <td>Crispy puff pastry filled with seasoned shredded chicken</td>
+                <td class="price">Rs. 180</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Table 2: Daily Baking & Store Timetable -->
+    <h2>Fresh Out of the Oven Timetable</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Fresh Batch / Activity</th>
+                <th>Availability</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>07:00 AM</strong></td>
+                <td>Store Opens & Morning Croissants / Danishes</td>
+                <td>Daily</td>
+            </tr>
+            <tr>
+                <td><strong>09:30 AM</strong></td>
+                <td>Fresh Sourdough, Baguettes & Multigrain Loaves</td>
+                <td>Daily</td>
+            </tr>
+            <tr>
+                <td><strong>12:30 PM</strong></td>
+                <td>Savory Patties, Quiches & Lunch Sandwiches</td>
+                <td>Mon – Sat</td>
+            </tr>
+            <tr>
+                <td><strong>04:00 PM</strong></td>
+                <td>Evening Tea Cakes, Brownies & Warm Cinnamon Rolls</td>
+                <td>Daily</td>
+            </tr>
+            <tr>
+                <td><strong>09:00 PM</strong></td>
+                <td>Store Closes (50% off remaining bread after 8:00 PM)</td>
+                <td>Daily</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
