@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now - Crunch Bakers & Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="table.html">Menu & Prices</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="form.html" class="active">Order Online</a>
+    <a href="about.html">About Us</a>
+
+  </nav>
+
+  <main class="container">
+    <h1>Order Now</h1>
+    <p>Pick a category, click Add to Cart on your favourites, then fill in your details and place your order.</p>
+
+    <div class="order-layout">
+
+      <div>
+
+        <!-- 5 category buttons: 2 bakery + 3 restaurant -->
+        <div id="categoryButtons">
+          <button type="button" class="btn" onclick="showCategory(0)">Breads & Savoury</button>
+          <button type="button" class="btn" onclick="showCategory(1)">Cakes & Sweets</button>
+          <button type="button" class="btn" onclick="showCategory(2)">Fast Food & Pizza</button>
+          <button type="button" class="btn" onclick="showCategory(3)">Main Course & Breakfast</button>
+          <button type="button" class="btn" onclick="showCategory(4)">Desserts & Drinks</button>
+        </div>
+
+        <h2 id="catTitle" style="margin-top: 1rem;">Bakery - Breads & Savoury</h2>
+
+        <!-- Items of each category (only one is visible at a time) -->
+        <section class="menu-grid" id="cat0" style="display: grid;">
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/SlicedSourdoughLoaf.jpg"></div>
+            <h3>Sourdough Loaf</h3>
+            <p>Naturally leavened crust with a soft, tangy interior</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 650</span>
+              <button type="button" class="btn" onclick="change(0, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/multigrainbead.jpg"></div>
+            <h3>Multigrain Bread</h3>
+            <p>Healthy loaf packed with seeds and grains</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 380</span>
+              <button type="button" class="btn" onclick="change(1, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/FrenchBaguette.jpg"></div>
+            <h3>French Baguette</h3>
+            <p>Crusty outside, light and airy inside</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 280</span>
+              <button type="button" class="btn" onclick="change(2, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/DinnerRolls.jpg"></div>
+            <h3>Dinner Rolls (6)</h3>
+            <p>Soft buttery rolls, perfect with any meal</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 300</span>
+              <button type="button" class="btn" onclick="change(3, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenPatties.jpg"></div>
+            <h3>Chicken Patties</h3>
+            <p>Crispy puff pastry filled with seasoned chicken</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 180</span>
+              <button type="button" class="btn" onclick="change(4, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/CheeseQuiche.jpg"></div>
+            <h3>Cheese Quiche</h3>
+            <p>Creamy baked tart with cheese and herbs</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 350</span>
+              <button type="button" class="btn" onclick="change(5, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="menu-grid" id="cat1" style="display: none;">
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChocolateFudgeCake.jpg"></div>
+            <h3>Chocolate Fudge Cake</h3>
+            <p>Rich dark chocolate sponge with silky ganache (per slice)</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(6, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/RedVelvetCake.jpg"></div>
+            <h3>Red Velvet Cake</h3>
+            <p>Velvety red sponge with cream cheese frosting (per slice)</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 480</span>
+              <button type="button" class="btn" onclick="change(7, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/StrawberryCheesecake.jpg"></div>
+            <h3>Strawberry Cheesecake</h3>
+            <p>Creamy baked cheesecake with strawberry topping (per slice)</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 520</span>
+              <button type="button" class="btn" onclick="change(8, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ButterCroissant.jpg"></div>
+            <h3>Butter Croissant</h3>
+            <p>Flaky, golden-brown pastry made with pure butter</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 320</span>
+              <button type="button" class="btn" onclick="change(9, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/CinnamonRoll.jpg"></div>
+            <h3>Cinnamon Roll</h3>
+            <p>Warm spiced brioche swirl with cream cheese glaze</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 380</span>
+              <button type="button" class="btn" onclick="change(10, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/FudgeBrownie.jpg" alt="FudgeBrownie"></div>
+            <h3>Fudge Brownie</h3>
+            <p>Soft, gooey brownie with walnut pieces</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 300</span>
+              <button type="button" class="btn" onclick="change(11, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChocoChipCookies.jpg" alt="ChocoChipCookies"></div>
+            <h3>Choco Chip Cookies (4)</h3>
+            <p>Crunchy cookies loaded with chocolate chips</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 250</span>
+              <button type="button" class="btn" onclick="change(12, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/VanillaCupcake.jpg" alt="VanillaCupcake"></div>
+            <h3>Vanilla Cupcake</h3>
+            <p>Fluffy cupcake with buttercream swirl</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 220</span>
+              <button type="button" class="btn" onclick="change(13, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="menu-grid" id="cat2" style="display: none;">
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ZingerBurger.jpg" alt="ZingerBurger"></div>
+            <h3>Zinger Burger</h3>
+            <p>Crispy chicken fillet with lettuce and special sauce</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 550</span>
+              <button type="button" class="btn" onclick="change(14, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ClubSandwich.jpg" alt="ClubSandwich"></div>
+            <h3>Club Sandwich</h3>
+            <p>Triple-layer sandwich with chicken, egg and veggies</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 600</span>
+              <button type="button" class="btn" onclick="change(15, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenWrap.jpg" alt="ChickenWrap"></div>
+            <h3>Chicken Wrap</h3>
+            <p>Grilled chicken, veggies and garlic sauce in a soft wrap</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(16, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenTikkaPizza.jpg" alt="ChickenTikkaPizza"></div>
+            <h3>Chicken Tikka Pizza</h3>
+            <p>Medium pizza with tikka chicken and melted cheese</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 1200</span>
+              <button type="button" class="btn" onclick="change(17, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/FajitaPizza.jpg" alt="FajitaPizza"></div>
+            <h3>Fajita Pizza</h3>
+            <p>Medium pizza with fajita chicken, onions and capsicum</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 1300</span>
+              <button type="button" class="btn" onclick="change(18, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/AlfredoPasta.jpg" alt="AlfredoPasta"></div>
+            <h3>Alfredo Pasta</h3>
+            <p>Creamy white sauce pasta with grilled chicken</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 750</span>
+              <button type="button" class="btn" onclick="change(19, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/CrispyFries.jpg" alt="CrispyFries"></div>
+            <h3>Crispy Fries</h3>
+            <p>Golden fries with a sprinkle of masala</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 250</span>
+              <button type="button" class="btn" onclick="change(20, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenNuggets.jpg" alt="ChickenNuggets"></div>
+            <h3>Chicken Nuggets (6)</h3>
+            <p>Crunchy nuggets served with a dip</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(21, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="menu-grid" id="cat3" style="display: none;">
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenBiryani.jpg" alt="ChickenBiryani"></div>
+            <h3>Chicken Biryani</h3>
+            <p>Fragrant rice layered with spiced chicken and raita</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 650</span>
+              <button type="button" class="btn" onclick="change(22, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ChickenKarahi(Half).jpg" alt="ChickenKarahi"></div>
+            <h3>Chicken Karahi (Half)</h3>
+            <p>Tomato and green chilli karahi, served with naan</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 1500</span>
+              <button type="button" class="btn" onclick="change(23, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/GrilledChickenPlatter.jpg" alt="GrilledChickenPlatter"></div>
+            <h3>Grilled Chicken Platter</h3>
+            <p>Grilled chicken with rice, salad and sauces</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 1100</span>
+              <button type="button" class="btn" onclick="change(24, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/HalwaPuri.jpg" alt="HalwaPuri"></div>
+            <h3>Halwa Puri</h3>
+            <p>Traditional breakfast with puri, halwa and chana</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(25, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/PancakeswithHoney.jpg" alt="pancakes"></div>
+            <h3>Pancakes with Honey</h3>
+            <p>Fluffy pancakes topped with butter and honey</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 500</span>
+              <button type="button" class="btn" onclick="change(26, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/OmelettewithToast.jpg" alt="OmeletteWithToast"></div>
+            <h3>Omelette with Toast</h3>
+            <p>Two-egg omelette served with buttered toast</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 350</span>
+              <button type="button" class="btn" onclick="change(27, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/CaesarSalad.jpg" alt="CaesarSalad"></div>
+            <h3>Caesar Salad</h3>
+            <p>Lettuce, chicken, croutons and Caesar dressing</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 550</span>
+              <button type="button" class="btn" onclick="change(28, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/Coleslaw.jpg" alt="Coleslaw"></div>
+            <h3>Coleslaw</h3>
+            <p>Fresh cabbage and carrot in creamy dressing</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 200</span>
+              <button type="button" class="btn" onclick="change(29, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="menu-grid" id="cat4" style="display: none;">
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/IceCreamSundae.jpg" alt="IceCreamSundae"></div>
+            <h3>Ice Cream Sundae</h3>
+            <p>Vanilla ice cream with chocolate sauce and nuts</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(30, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/WafflewithIceCream.jpg" alt="WaffleWithIceCream"></div>
+            <h3>Waffle with Ice Cream</h3>
+            <p>Warm waffle topped with ice cream and syrup</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 650</span>
+              <button type="button" class="btn" onclick="change(31, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/Kulfi.jpg" alt="Kulfi"></div>
+            <h3>Kulfi</h3>
+            <p>Traditional creamy frozen dessert with pistachio</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 300</span>
+              <button type="button" class="btn" onclick="change(32, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/Firni.jpg" alt="Firni"></div>
+            <h3>Firni</h3>
+            <p>Chilled rice pudding flavoured with cardamom</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 250</span>
+              <button type="button" class="btn" onclick="change(33, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/Cappuccino.jpg" alt="Cappuccino"></div>
+            <h3>Cappuccino</h3>
+            <p>Espresso with steamed milk and a thick foam</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 400</span>
+              <button type="button" class="btn" onclick="change(34, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/ColdCoffee.jpg" alt="ColdCoffee"></div>
+            <h3>Cold Coffee</h3>
+            <p>Chilled coffee blended with milk and ice cream</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 450</span>
+              <button type="button" class="btn" onclick="change(35, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/FreshLemonade.jpg" alt="FreshLemonade"></div>
+            <h3>Fresh Lemonade</h3>
+            <p>Freshly squeezed lemon with a hint of mint</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 250</span>
+              <button type="button" class="btn" onclick="change(36, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/MintMargarita.jpg" alt="MintMargarita"></div>
+            <h3>Mint Margarita</h3>
+            <p>Cool mint and lemon drink served over ice</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 300</span>
+              <button type="button" class="btn" onclick="change(37, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/HotChocolate.jpg" alt="HotChocolate"></div>
+            <h3>Hot Chocolate</h3>
+            <p>Warm creamy chocolate drink with whipped cream</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 380</span>
+              <button type="button" class="btn" onclick="change(38, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="emoji"><img src="Pictures/MangoShake.jpg" alt="MangoShake"></div>
+            <h3>Mango Shake</h3>
+            <p>Thick shake made with fresh mango</p>
+            <div class="item-bottom">
+              <span class="price">Rs. 400</span>
+              <button type="button" class="btn" onclick="change(39, 1)">Add to Cart</button>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- Cart + order details -->
+      <aside class="cart">
+        <h2>🛒 Your Cart</h2>
+
+        <p class="cart-empty" id="emptyMsg">Your cart is empty. Add something tasty!</p>
+
+        <!-- Cart rows: each one stays hidden until that item is added -->
+        <div class="cart-row" id="row0" style="display: none;">
+          <div>
+            <div class="name">Sourdough Loaf</div>
+            <div class="sub" id="sub0">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(0, -1)">-</button>
+            <span id="q0">0</span>
+            <button type="button" onclick="change(0, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row1" style="display: none;">
+          <div>
+            <div class="name">Multigrain Bread</div>
+            <div class="sub" id="sub1">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(1, -1)">-</button>
+            <span id="q1">0</span>
+            <button type="button" onclick="change(1, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row2" style="display: none;">
+          <div>
+            <div class="name">French Baguette</div>
+            <div class="sub" id="sub2">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(2, -1)">-</button>
+            <span id="q2">0</span>
+            <button type="button" onclick="change(2, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row3" style="display: none;">
+          <div>
+            <div class="name">Dinner Rolls (6)</div>
+            <div class="sub" id="sub3">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(3, -1)">-</button>
+            <span id="q3">0</span>
+            <button type="button" onclick="change(3, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row4" style="display: none;">
+          <div>
+            <div class="name">Chicken Patties</div>
+            <div class="sub" id="sub4">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(4, -1)">-</button>
+            <span id="q4">0</span>
+            <button type="button" onclick="change(4, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row5" style="display: none;">
+          <div>
+            <div class="name">Cheese Quiche</div>
+            <div class="sub" id="sub5">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(5, -1)">-</button>
+            <span id="q5">0</span>
+            <button type="button" onclick="change(5, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row6" style="display: none;">
+          <div>
+            <div class="name">Chocolate Fudge Cake</div>
+            <div class="sub" id="sub6">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(6, -1)">-</button>
+            <span id="q6">0</span>
+            <button type="button" onclick="change(6, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row7" style="display: none;">
+          <div>
+            <div class="name">Red Velvet Cake</div>
+            <div class="sub" id="sub7">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(7, -1)">-</button>
+            <span id="q7">0</span>
+            <button type="button" onclick="change(7, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row8" style="display: none;">
+          <div>
+            <div class="name">Strawberry Cheesecake</div>
+            <div class="sub" id="sub8">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(8, -1)">-</button>
+            <span id="q8">0</span>
+            <button type="button" onclick="change(8, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row9" style="display: none;">
+          <div>
+            <div class="name">Butter Croissant</div>
+            <div class="sub" id="sub9">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(9, -1)">-</button>
+            <span id="q9">0</span>
+            <button type="button" onclick="change(9, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row10" style="display: none;">
+          <div>
+            <div class="name">Cinnamon Roll</div>
+            <div class="sub" id="sub10">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(10, -1)">-</button>
+            <span id="q10">0</span>
+            <button type="button" onclick="change(10, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row11" style="display: none;">
+          <div>
+            <div class="name">Fudge Brownie</div>
+            <div class="sub" id="sub11">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(11, -1)">-</button>
+            <span id="q11">0</span>
+            <button type="button" onclick="change(11, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row12" style="display: none;">
+          <div>
+            <div class="name">Choco Chip Cookies (4)</div>
+            <div class="sub" id="sub12">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(12, -1)">-</button>
+            <span id="q12">0</span>
+            <button type="button" onclick="change(12, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row13" style="display: none;">
+          <div>
+            <div class="name">Vanilla Cupcake</div>
+            <div class="sub" id="sub13">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(13, -1)">-</button>
+            <span id="q13">0</span>
+            <button type="button" onclick="change(13, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row14" style="display: none;">
+          <div>
+            <div class="name">Zinger Burger</div>
+            <div class="sub" id="sub14">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(14, -1)">-</button>
+            <span id="q14">0</span>
+            <button type="button" onclick="change(14, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row15" style="display: none;">
+          <div>
+            <div class="name">Club Sandwich</div>
+            <div class="sub" id="sub15">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(15, -1)">-</button>
+            <span id="q15">0</span>
+            <button type="button" onclick="change(15, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row16" style="display: none;">
+          <div>
+            <div class="name">Chicken Wrap</div>
+            <div class="sub" id="sub16">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(16, -1)">-</button>
+            <span id="q16">0</span>
+            <button type="button" onclick="change(16, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row17" style="display: none;">
+          <div>
+            <div class="name">Chicken Tikka Pizza</div>
+            <div class="sub" id="sub17">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(17, -1)">-</button>
+            <span id="q17">0</span>
+            <button type="button" onclick="change(17, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row18" style="display: none;">
+          <div>
+            <div class="name">Fajita Pizza</div>
+            <div class="sub" id="sub18">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(18, -1)">-</button>
+            <span id="q18">0</span>
+            <button type="button" onclick="change(18, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row19" style="display: none;">
+          <div>
+            <div class="name">Alfredo Pasta</div>
+            <div class="sub" id="sub19">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(19, -1)">-</button>
+            <span id="q19">0</span>
+            <button type="button" onclick="change(19, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row20" style="display: none;">
+          <div>
+            <div class="name">Crispy Fries</div>
+            <div class="sub" id="sub20">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(20, -1)">-</button>
+            <span id="q20">0</span>
+            <button type="button" onclick="change(20, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row21" style="display: none;">
+          <div>
+            <div class="name">Chicken Nuggets (6)</div>
+            <div class="sub" id="sub21">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(21, -1)">-</button>
+            <span id="q21">0</span>
+            <button type="button" onclick="change(21, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row22" style="display: none;">
+          <div>
+            <div class="name">Chicken Biryani</div>
+            <div class="sub" id="sub22">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(22, -1)">-</button>
+            <span id="q22">0</span>
+            <button type="button" onclick="change(22, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row23" style="display: none;">
+          <div>
+            <div class="name">Chicken Karahi (Half)</div>
+            <div class="sub" id="sub23">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(23, -1)">-</button>
+            <span id="q23">0</span>
+            <button type="button" onclick="change(23, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row24" style="display: none;">
+          <div>
+            <div class="name">Grilled Chicken Platter</div>
+            <div class="sub" id="sub24">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(24, -1)">-</button>
+            <span id="q24">0</span>
+            <button type="button" onclick="change(24, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row25" style="display: none;">
+          <div>
+            <div class="name">Halwa Puri</div>
+            <div class="sub" id="sub25">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(25, -1)">-</button>
+            <span id="q25">0</span>
+            <button type="button" onclick="change(25, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row26" style="display: none;">
+          <div>
+            <div class="name">Pancakes with Honey</div>
+            <div class="sub" id="sub26">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(26, -1)">-</button>
+            <span id="q26">0</span>
+            <button type="button" onclick="change(26, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row27" style="display: none;">
+          <div>
+            <div class="name">Omelette with Toast</div>
+            <div class="sub" id="sub27">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(27, -1)">-</button>
+            <span id="q27">0</span>
+            <button type="button" onclick="change(27, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row28" style="display: none;">
+          <div>
+            <div class="name">Caesar Salad</div>
+            <div class="sub" id="sub28">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(28, -1)">-</button>
+            <span id="q28">0</span>
+            <button type="button" onclick="change(28, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row29" style="display: none;">
+          <div>
+            <div class="name">Coleslaw</div>
+            <div class="sub" id="sub29">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(29, -1)">-</button>
+            <span id="q29">0</span>
+            <button type="button" onclick="change(29, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row30" style="display: none;">
+          <div>
+            <div class="name">Ice Cream Sundae</div>
+            <div class="sub" id="sub30">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(30, -1)">-</button>
+            <span id="q30">0</span>
+            <button type="button" onclick="change(30, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row31" style="display: none;">
+          <div>
+            <div class="name">Waffle with Ice Cream</div>
+            <div class="sub" id="sub31">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(31, -1)">-</button>
+            <span id="q31">0</span>
+            <button type="button" onclick="change(31, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row32" style="display: none;">
+          <div>
+            <div class="name">Kulfi</div>
+            <div class="sub" id="sub32">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(32, -1)">-</button>
+            <span id="q32">0</span>
+            <button type="button" onclick="change(32, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row33" style="display: none;">
+          <div>
+            <div class="name">Firni</div>
+            <div class="sub" id="sub33">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(33, -1)">-</button>
+            <span id="q33">0</span>
+            <button type="button" onclick="change(33, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row34" style="display: none;">
+          <div>
+            <div class="name">Cappuccino</div>
+            <div class="sub" id="sub34">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(34, -1)">-</button>
+            <span id="q34">0</span>
+            <button type="button" onclick="change(34, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row35" style="display: none;">
+          <div>
+            <div class="name">Cold Coffee</div>
+            <div class="sub" id="sub35">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(35, -1)">-</button>
+            <span id="q35">0</span>
+            <button type="button" onclick="change(35, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row36" style="display: none;">
+          <div>
+            <div class="name">Fresh Lemonade</div>
+            <div class="sub" id="sub36">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(36, -1)">-</button>
+            <span id="q36">0</span>
+            <button type="button" onclick="change(36, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row37" style="display: none;">
+          <div>
+            <div class="name">Mint Margarita</div>
+            <div class="sub" id="sub37">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(37, -1)">-</button>
+            <span id="q37">0</span>
+            <button type="button" onclick="change(37, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row38" style="display: none;">
+          <div>
+            <div class="name">Hot Chocolate</div>
+            <div class="sub" id="sub38">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(38, -1)">-</button>
+            <span id="q38">0</span>
+            <button type="button" onclick="change(38, 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-row" id="row39" style="display: none;">
+          <div>
+            <div class="name">Mango Shake</div>
+            <div class="sub" id="sub39">Rs. 0</div>
+          </div>
+          <div class="qty">
+            <button type="button" onclick="change(39, -1)">-</button>
+            <span id="q39">0</span>
+            <button type="button" onclick="change(39, 1)">+</button>
+          </div>
+        </div>
+
+        <div class="cart-total"><span>Total</span><span id="total">Rs. 0</span></div>
+
+        <form class="order-form" id="orderForm" onsubmit="placeOrder(event)">
+          <input type="text" id="custName" placeholder="Your name" required>
+          <input type="email" id="custEmail" placeholder="Email address" required>
+          <input type="tel" id="custPhone" placeholder="Phone number" required>
+          <select id="custType" required>
+            <option value="">Delivery or Pickup?</option>
+            <option value="Home Delivery">Home Delivery</option>
+            <option value="Store Pickup">Store Pickup</option>
+          </select>
+          <textarea id="custAddress" rows="2" placeholder="Delivery address / pickup notes" required></textarea>
+          <button type="submit" class="btn btn-full">Place Order</button>
+        </form>
+        <div class="msg" id="msg"></div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Crunchy chrunch Bakery and Restauran | Web Technologies Group Project</p>
+  </footer>
+
+  <script>
+    // Price of all 40 items (same order as the cards above)
+    var prices = [650, 380, 280, 300, 180, 350, 450, 480, 520, 320, 380, 300, 250, 220, 550, 600, 450, 1200, 1300, 750, 250, 450, 650, 1500, 1100, 450, 500, 350, 550, 200, 450, 650, 300, 250, 400, 450, 250, 300, 380, 400];
+    var qty = [];
+    for (var i = 0; i < prices.length; i++) {
+      qty.push(0);
+    }
+
+    // Titles of the 5 categories
+    var titles = ["Bakery - Breads & Savoury", "Bakery - Cakes & Sweets", "Restaurant - Fast Food, Pizza & Pasta", "Restaurant - Main Course, Breakfast & Salads", "Restaurant - Desserts & Drinks"];
+
+    // Shows only the chosen category and hides the others
+    function showCategory(n) {
+      for (var i = 0; i < 5; i++) {
+        document.getElementById("cat" + i).style.display = "none";
+      }
+      document.getElementById("cat" + n).style.display = "grid";
+      document.getElementById("catTitle").innerHTML = titles[n];
+    }
+
+    // Used by Add to Cart (+1) and by the + and - buttons in the cart
+    function change(item, amount) {
+      qty[item] = qty[item] + amount;
+      if (qty[item] < 0) {
+        qty[item] = 0;
+      }
+      showItem(item);
+    }
+
+    // Updates one cart row: quantity, subtotal, and shows or hides the row
+    function showItem(item) {
+      document.getElementById("q" + item).innerHTML = qty[item];
+      document.getElementById("sub" + item).innerHTML = "Rs. " + prices[item] * qty[item];
+      if (qty[item] > 0) {
+        document.getElementById("row" + item).style.display = "flex";
+      } else {
+        document.getElementById("row" + item).style.display = "none";
+      }
+      return updateTotal();
+    }
+
+    // Adds up price x quantity for all items and shows the total
+    function updateTotal() {
+      var total = 0;
+      var count = 0;
+      for (var i = 0; i < prices.length; i++) {
+        total = total + prices[i] * qty[i];
+        count = count + qty[i];
+      }
+      document.getElementById("total").innerHTML = "Rs. " + total;
+      if (count == 0) {
+        document.getElementById("emptyMsg").style.display = "block";
+      } else {
+        document.getElementById("emptyMsg").style.display = "none";
+      }
+      return total;
+    }
+
+    // Runs when the form is submitted
+    function placeOrder(event) {
+      event.preventDefault();   // stop the page from reloading
+
+      var msg = document.getElementById("msg");
+      var total = updateTotal();
+
+      if (total == 0) {
+        msg.className = "msg err";
+        msg.innerHTML = "Please add at least one item to your cart first.";
+        return;
+      }
+
+      var name = document.getElementById("custName").value;
+      msg.className = "msg ok";
+      msg.innerHTML = "Thank you, " + name + "! Your order of Rs. " + total + " has been placed.";
+
+      // Empty the cart and clear the form
+      for (var i = 0; i < prices.length; i++) {
+        qty[i] = 0;
+        showItem(i);
+      }
+      document.getElementById("orderForm").reset();
+    }
+  </script>
+
+</body>
+</html>

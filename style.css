@@ -231,7 +231,8 @@ footer {
   background-color: #d97736;
   color: #ffffff;
   border: none;
-  padding: 0.55rem 1rem;
+  padding: 0.55rem 0.55rem;
+  gap: 20px;
   border-radius: 30px;
   font-size: 0.92rem;
   font-weight: 600;
@@ -364,6 +365,17 @@ footer {
   display: block;
   background: #fee2e2;
   color: #991b1b;
+}
+#categoryButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 15px;
+}
+.emoji img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 @media (max-width: 800px) {

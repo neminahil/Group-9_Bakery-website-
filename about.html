@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Crunchy chrunch Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="table.html">Menu & Prices</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="form.html">Order Online</a>
+    <a href="about.html" class="active">About Us</a>
+  </nav>
+
+  <main class="container">
+    <h1>About Crunchy chrunch Bakery and Restaurant</h1>
+    <p>
+      Fresh bread, golden pastries and celebration cakes, baked with love every single morning.
+      Get to know the story, the people and the values behind our bakery.
+    </p>
+
+    <!-- Our Story -->
+    <h2>Our Story</h2>
+    <p>
+      Crunchy chrunch Bakery started as a small neighbourhood oven with one big idea: good food should be
+      made fresh, from honest ingredients, and shared with everyone. Today we bake sourdough loaves,
+      butter croissants, chocolate fudge cakes, cinnamon rolls and savoury patties, and every item still
+      comes out of the oven the same morning it reaches your table.
+    </p>
+    <img src="Pictures/crunchy crunch bakery and resturant.jpeg" alt="Our bakery shop front with a display of fresh cakes and pastries"
+         style="max-width: 100%; border-radius: 12px;">
+
+    <!-- What We Stand For -->
+    <h2 class="section-divider">What We Stand For</h2>
+    <section class="menu-grid">
+
+      <div class="item-card">
+        <div class="emoji">🌾</div>
+        <h3>Quality Ingredients</h3>
+        <p>Pure butter, fresh dairy and carefully chosen flour in everything we bake.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🔥</div>
+        <h3>Baked Fresh Daily</h3>
+        <p>Every batch is made in the morning, so you always get something warm and fresh.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">💛</div>
+        <h3>Made With Love</h3>
+        <p>Traditional recipes and a small team that cares about every single order.</p>
+      </div>
+
+    </section>
+
+    <!-- Opening Hours -->
+    <h2 class="section-divider">Opening Hours</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Opens</th>
+            <th>Closes</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday – Friday</td>
+            <td>07:00 AM</td>
+            <td>09:00 PM</td>
+            <td><span class="badge badge-stock">Open</span></td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>07:00 AM</td>
+            <td>10:00 PM</td>
+            <td><span class="badge badge-morning">Extended Hours</span></td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>08:00 AM</td>
+            <td>09:00 PM</td>
+            <td><span class="badge badge-preorder">Pre-orders Welcome</span></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">50% off remaining bread after 8:00 PM, every day.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- Team -->
+    <h2 class="section-divider">Meet the Team</h2>
+    <section class="menu-grid">
+
+      <div class="item-card">
+        <div class="emoji">👩‍🍳</div>
+        <h3>Noor e Minahil</h3>
+        <p>Group Member – Project Team</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">👨‍🍳</div>
+        <h3>Hafiz Ibrahim</h3>
+        <p>Group Member – Project Team</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🧑‍🍳</div>
+        <h3>Faisal Ahmed Kazimi</h3>
+        <p>Group Member – Project Team</p>
+      </div>
+
+    </section>
+
+    <!-- Contact -->
+    <h2 class="section-divider">Visit or Contact Us</h2>
+    <section class="menu-grid">
+
+      <div class="item-card">
+        <div class="emoji">📍</div>
+        <h3>Address</h3>
+        <p>Crunchy chrunch Bakery, Main Market, Islamabad</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">📞</div>
+        <h3>Phone</h3>
+        <p>+92 300 1234567</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">✉️</div>
+        <h3>Email</h3>
+        <p>hello@crunchychrunch.com</p>
+      </div>
+
+    </section>
+
+    <!-- Call to action -->
+    <h2 class="section-divider">Hungry Already?</h2>
+    <p>Pick your favourites and we will have them ready fresh for you.</p>
+    <button class="btn" onclick="goToOrder()">Order Now</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Crunchy chrunch Bakery and Restauran | Web Technologies Group Project</p>
+  </footer>
+
+  <script>
+    // Takes the visitor to the order page when the button is clicked
+    function goToOrder() {
+      window.location.href = "form.html";
+    }
+  </script>
+
+</body>
+</html>
