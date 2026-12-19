@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff8f0;
+  color: #3b2a20;
+}
+header {
+  background: #8b5a3c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav {
+  background: #6f4529;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+}
+main {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+.service {
+  background: white;
+  border: 1px solid #e5d3c3;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+form input, form select, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #8b5a3c;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#message {
+  margin-top: 12px;
+  color: green;
+}
