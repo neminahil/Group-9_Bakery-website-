@@ -386,3 +386,11 @@ footer {
     position: static;
   }
 }
+
+.hero-img {
+  width: 80%;        
+  border-radius: 20px;
+  height: auto;
+  display: block;
+  margin: 0 auto;  
+}
