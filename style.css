@@ -24,6 +24,9 @@ nav {
   flex-wrap: wrap;
   gap: 0.75rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
 nav a {
@@ -393,4 +396,8 @@ footer {
   height: auto;
   display: block;
   margin: 0 auto;  
+}
+
+#categoryButtons .btn:hover {
+  background-color: #6b4024;
 }
