@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deals - Crunch Bakers & Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="table.html">Menu & Prices</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="deals.html" class="active">Deals</a>
+    <a href="form.html">Order Online</a>
+    <a href="services.html">Our Services</a>
+    <a href="about.html">About Us</a>
+  </nav>
+
+  <main class="container">
+    <h1>Our Deals</h1>
+    <p>Save more by ordering your favourites together.</p>
+
+    <div class="order-layout">
+
+      <section class="menu-grid">
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/ButterCroissant.jpg" alt="Butter Croissant"></div>
+          <h3>Breakfast Deal</h3>
+          <p>2 Butter Croissants + 2 Cappuccinos</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 1200</span>
+            <button class="btn" onclick="addToCart('Breakfast Deal', 1200)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/HalwaPuri.jpg" alt="Halwa Puri"></div>
+          <h3>Desi Nashta Deal</h3>
+          <p>2 Halwa Puri + 1 Omelette with Toast</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 850</span>
+            <button class="btn" onclick="addToCart('Desi Nashta Deal', 850)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/ZingerBurger.jpg" alt="Zinger Burger"></div>
+          <h3>Zinger Meal</h3>
+          <p>1 Zinger Burger + Crispy Fries + Fresh Lemonade</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 800</span>
+            <button class="btn" onclick="addToCart('Zinger Meal', 800)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/ChickenTikkaPizza.jpg" alt="Chicken Tikka Pizza"></div>
+          <h3>Pizza Party</h3>
+          <p>Chicken Tikka Pizza + Fajita Pizza + 6 Nuggets + 2 Cold Coffees</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 3200</span>
+            <button class="btn" onclick="addToCart('Pizza Party', 3200)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/ChickenKarahi(Half).jpg" alt="Chicken Karahi"></div>
+          <h3>Family Dinner</h3>
+          <p>Chicken Karahi (Half) + 2 Chicken Biryani + Coleslaw + 4 Firni</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 3500</span>
+            <button class="btn" onclick="addToCart('Family Dinner', 3500)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div class="emoji"><img src="Pictures/ChocolateFudgeCake.jpg" alt="Chocolate Fudge Cake"></div>
+          <h3>Tea Time Box</h3>
+          <p>2 Fudge Cake slices + 2 Cinnamon Rolls + 4 Chicken Patties</p>
+          <div class="item-bottom">
+            <span class="price">Rs. 2100</span>
+            <button class="btn" onclick="addToCart('Tea Time Box', 2100)">Add to Cart</button>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="cart">
+        <h2>🛒 Your Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total"><span>Total</span><span id="cartTotal">Rs. 0</span></div>
+
+        <form class="order-form" id="orderForm" onsubmit="placeOrder(event)">
+          <input type="text" id="custName" placeholder="Your name" required>
+          <input type="tel" id="custPhone" placeholder="Phone number" required>
+          <textarea id="custAddress" rows="2" placeholder="Delivery address" required></textarea>
+          <button type="submit" class="btn btn-full">Place Order</button>
+        </form>
+        <div class="msg" id="msg"></div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Crunch Bakers & Restaurant | Web Technologies Group Project</p>
+  </footer>
+
+  <script>
+    var cart = [];   // list of items in the cart
+
+    // Add a deal; if it is already there, increase its quantity
+    function addToCart(name, price) {
+      for (var i = 0; i < cart.length; i++) {
+        if (cart[i].name == name) {
+          cart[i].qty = cart[i].qty + 1;
+          showCart();
+          return;
+        }
+      }
+      cart.push({ name: name, price: price, qty: 1 });
+      showCart();
+    }
+
+    // change is +1 or -1
+    function changeQty(index, change) {
+      cart[index].qty = cart[index].qty + change;
+      if (cart[index].qty == 0) {
+        cart.splice(index, 1);   // remove from cart
+      }
+      showCart();
+    }
+
+    // Draw the cart and return the total
+    function showCart() {
+      var html = "";
+      var total = 0;
+
+      for (var i = 0; i < cart.length; i++) {
+        var subtotal = cart[i].price * cart[i].qty;
+        total = total + subtotal;
+
+        html += '<div class="cart-row">';
+        html += '<div><div class="name">' + cart[i].name + '</div>';
+        html += '<div class="sub">Rs. ' + subtotal + '</div></div>';
+        html += '<div class="qty">';
+        html += '<button onclick="changeQty(' + i + ', -1)">-</button>';
+        html += '<span>' + cart[i].qty + '</span>';
+        html += '<button onclick="changeQty(' + i + ', 1)">+</button>';
+        html += '</div></div>';
+      }
+
+      if (cart.length == 0) {
+        html = '<p class="cart-empty">Your cart is empty. Pick a deal!</p>';
+      }
+
+      document.getElementById("cartItems").innerHTML = html;
+      document.getElementById("cartTotal").innerHTML = "Rs. " + total;
+      return total;
+    }
+
+    // Runs when the order form is submitted
+    function placeOrder(event) {
+      event.preventDefault();   // do not reload the page
+
+      var msg = document.getElementById("msg");
+      var total = showCart();
+
+      if (cart.length == 0) {
+        msg.className = "msg err";
+        msg.textContent = "Please add at least one deal first.";
+        return;
+      }
+
+      var name = document.getElementById("custName").value;
+      msg.className = "msg ok";
+      msg.textContent = "Thank you, " + name + "! Your order of Rs. " + total + " has been placed.";
+
+      cart = [];
+      showCart();
+      document.getElementById("orderForm").reset();
+    }
+
+    showCart();
+  </script>
+
+</body>
+</html>
