@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Order Now - Crunch Bakers & Restaurant</title>
-  <link rel="stylesheet" href="CSS Files/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -28,7 +28,7 @@
 
         <!-- 5 category buttons: 2 bakery + 3 restaurant -->
         <div id="categoryButtons">
-          <button type="button" class="btn" onclick="showCategory(0)">Breads & Savoury</button>
+          <button type="button" class="btn selected" onclick="showCategory(0)">Breads & Savoury</button>
           <button type="button" class="btn" onclick="showCategory(1)">Cakes & Sweets</button>
           <button type="button" class="btn" onclick="showCategory(2)">Fast Food & Pizza</button>
           <button type="button" class="btn" onclick="showCategory(3)">Main Course & Breakfast</button>
@@ -466,447 +466,8 @@
 
         <p class="cart-empty" id="emptyMsg">Your cart is empty. Add something tasty!</p>
 
-        <!-- Cart rows: each one stays hidden until that item is added -->
-        <div class="cart-row" id="row0" style="display: none;">
-          <div>
-            <div class="name">Sourdough Loaf</div>
-            <div class="sub" id="sub0">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(0, -1)">-</button>
-            <span id="q0">0</span>
-            <button type="button" onclick="change(0, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row1" style="display: none;">
-          <div>
-            <div class="name">Multigrain Bread</div>
-            <div class="sub" id="sub1">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(1, -1)">-</button>
-            <span id="q1">0</span>
-            <button type="button" onclick="change(1, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row2" style="display: none;">
-          <div>
-            <div class="name">French Baguette</div>
-            <div class="sub" id="sub2">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(2, -1)">-</button>
-            <span id="q2">0</span>
-            <button type="button" onclick="change(2, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row3" style="display: none;">
-          <div>
-            <div class="name">Dinner Rolls (6)</div>
-            <div class="sub" id="sub3">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(3, -1)">-</button>
-            <span id="q3">0</span>
-            <button type="button" onclick="change(3, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row4" style="display: none;">
-          <div>
-            <div class="name">Chicken Patties</div>
-            <div class="sub" id="sub4">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(4, -1)">-</button>
-            <span id="q4">0</span>
-            <button type="button" onclick="change(4, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row5" style="display: none;">
-          <div>
-            <div class="name">Cheese Quiche</div>
-            <div class="sub" id="sub5">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(5, -1)">-</button>
-            <span id="q5">0</span>
-            <button type="button" onclick="change(5, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row6" style="display: none;">
-          <div>
-            <div class="name">Chocolate Fudge Cake</div>
-            <div class="sub" id="sub6">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(6, -1)">-</button>
-            <span id="q6">0</span>
-            <button type="button" onclick="change(6, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row7" style="display: none;">
-          <div>
-            <div class="name">Red Velvet Cake</div>
-            <div class="sub" id="sub7">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(7, -1)">-</button>
-            <span id="q7">0</span>
-            <button type="button" onclick="change(7, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row8" style="display: none;">
-          <div>
-            <div class="name">Strawberry Cheesecake</div>
-            <div class="sub" id="sub8">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(8, -1)">-</button>
-            <span id="q8">0</span>
-            <button type="button" onclick="change(8, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row9" style="display: none;">
-          <div>
-            <div class="name">Butter Croissant</div>
-            <div class="sub" id="sub9">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(9, -1)">-</button>
-            <span id="q9">0</span>
-            <button type="button" onclick="change(9, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row10" style="display: none;">
-          <div>
-            <div class="name">Cinnamon Roll</div>
-            <div class="sub" id="sub10">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(10, -1)">-</button>
-            <span id="q10">0</span>
-            <button type="button" onclick="change(10, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row11" style="display: none;">
-          <div>
-            <div class="name">Fudge Brownie</div>
-            <div class="sub" id="sub11">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(11, -1)">-</button>
-            <span id="q11">0</span>
-            <button type="button" onclick="change(11, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row12" style="display: none;">
-          <div>
-            <div class="name">Choco Chip Cookies (4)</div>
-            <div class="sub" id="sub12">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(12, -1)">-</button>
-            <span id="q12">0</span>
-            <button type="button" onclick="change(12, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row13" style="display: none;">
-          <div>
-            <div class="name">Vanilla Cupcake</div>
-            <div class="sub" id="sub13">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(13, -1)">-</button>
-            <span id="q13">0</span>
-            <button type="button" onclick="change(13, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row14" style="display: none;">
-          <div>
-            <div class="name">Zinger Burger</div>
-            <div class="sub" id="sub14">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(14, -1)">-</button>
-            <span id="q14">0</span>
-            <button type="button" onclick="change(14, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row15" style="display: none;">
-          <div>
-            <div class="name">Club Sandwich</div>
-            <div class="sub" id="sub15">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(15, -1)">-</button>
-            <span id="q15">0</span>
-            <button type="button" onclick="change(15, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row16" style="display: none;">
-          <div>
-            <div class="name">Chicken Wrap</div>
-            <div class="sub" id="sub16">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(16, -1)">-</button>
-            <span id="q16">0</span>
-            <button type="button" onclick="change(16, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row17" style="display: none;">
-          <div>
-            <div class="name">Chicken Tikka Pizza</div>
-            <div class="sub" id="sub17">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(17, -1)">-</button>
-            <span id="q17">0</span>
-            <button type="button" onclick="change(17, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row18" style="display: none;">
-          <div>
-            <div class="name">Fajita Pizza</div>
-            <div class="sub" id="sub18">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(18, -1)">-</button>
-            <span id="q18">0</span>
-            <button type="button" onclick="change(18, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row19" style="display: none;">
-          <div>
-            <div class="name">Alfredo Pasta</div>
-            <div class="sub" id="sub19">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(19, -1)">-</button>
-            <span id="q19">0</span>
-            <button type="button" onclick="change(19, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row20" style="display: none;">
-          <div>
-            <div class="name">Crispy Fries</div>
-            <div class="sub" id="sub20">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(20, -1)">-</button>
-            <span id="q20">0</span>
-            <button type="button" onclick="change(20, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row21" style="display: none;">
-          <div>
-            <div class="name">Chicken Nuggets (6)</div>
-            <div class="sub" id="sub21">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(21, -1)">-</button>
-            <span id="q21">0</span>
-            <button type="button" onclick="change(21, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row22" style="display: none;">
-          <div>
-            <div class="name">Chicken Biryani</div>
-            <div class="sub" id="sub22">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(22, -1)">-</button>
-            <span id="q22">0</span>
-            <button type="button" onclick="change(22, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row23" style="display: none;">
-          <div>
-            <div class="name">Chicken Karahi (Half)</div>
-            <div class="sub" id="sub23">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(23, -1)">-</button>
-            <span id="q23">0</span>
-            <button type="button" onclick="change(23, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row24" style="display: none;">
-          <div>
-            <div class="name">Grilled Chicken Platter</div>
-            <div class="sub" id="sub24">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(24, -1)">-</button>
-            <span id="q24">0</span>
-            <button type="button" onclick="change(24, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row25" style="display: none;">
-          <div>
-            <div class="name">Halwa Puri</div>
-            <div class="sub" id="sub25">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(25, -1)">-</button>
-            <span id="q25">0</span>
-            <button type="button" onclick="change(25, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row26" style="display: none;">
-          <div>
-            <div class="name">Pancakes with Honey</div>
-            <div class="sub" id="sub26">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(26, -1)">-</button>
-            <span id="q26">0</span>
-            <button type="button" onclick="change(26, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row27" style="display: none;">
-          <div>
-            <div class="name">Omelette with Toast</div>
-            <div class="sub" id="sub27">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(27, -1)">-</button>
-            <span id="q27">0</span>
-            <button type="button" onclick="change(27, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row28" style="display: none;">
-          <div>
-            <div class="name">Caesar Salad</div>
-            <div class="sub" id="sub28">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(28, -1)">-</button>
-            <span id="q28">0</span>
-            <button type="button" onclick="change(28, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row29" style="display: none;">
-          <div>
-            <div class="name">Coleslaw</div>
-            <div class="sub" id="sub29">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(29, -1)">-</button>
-            <span id="q29">0</span>
-            <button type="button" onclick="change(29, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row30" style="display: none;">
-          <div>
-            <div class="name">Ice Cream Sundae</div>
-            <div class="sub" id="sub30">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(30, -1)">-</button>
-            <span id="q30">0</span>
-            <button type="button" onclick="change(30, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row31" style="display: none;">
-          <div>
-            <div class="name">Waffle with Ice Cream</div>
-            <div class="sub" id="sub31">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(31, -1)">-</button>
-            <span id="q31">0</span>
-            <button type="button" onclick="change(31, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row32" style="display: none;">
-          <div>
-            <div class="name">Kulfi</div>
-            <div class="sub" id="sub32">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(32, -1)">-</button>
-            <span id="q32">0</span>
-            <button type="button" onclick="change(32, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row33" style="display: none;">
-          <div>
-            <div class="name">Firni</div>
-            <div class="sub" id="sub33">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(33, -1)">-</button>
-            <span id="q33">0</span>
-            <button type="button" onclick="change(33, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row34" style="display: none;">
-          <div>
-            <div class="name">Cappuccino</div>
-            <div class="sub" id="sub34">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(34, -1)">-</button>
-            <span id="q34">0</span>
-            <button type="button" onclick="change(34, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row35" style="display: none;">
-          <div>
-            <div class="name">Cold Coffee</div>
-            <div class="sub" id="sub35">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(35, -1)">-</button>
-            <span id="q35">0</span>
-            <button type="button" onclick="change(35, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row36" style="display: none;">
-          <div>
-            <div class="name">Fresh Lemonade</div>
-            <div class="sub" id="sub36">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(36, -1)">-</button>
-            <span id="q36">0</span>
-            <button type="button" onclick="change(36, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row37" style="display: none;">
-          <div>
-            <div class="name">Mint Margarita</div>
-            <div class="sub" id="sub37">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(37, -1)">-</button>
-            <span id="q37">0</span>
-            <button type="button" onclick="change(37, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row38" style="display: none;">
-          <div>
-            <div class="name">Hot Chocolate</div>
-            <div class="sub" id="sub38">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(38, -1)">-</button>
-            <span id="q38">0</span>
-            <button type="button" onclick="change(38, 1)">+</button>
-          </div>
-        </div>
-        <div class="cart-row" id="row39" style="display: none;">
-          <div>
-            <div class="name">Mango Shake</div>
-            <div class="sub" id="sub39">Rs. 0</div>
-          </div>
-          <div class="qty">
-            <button type="button" onclick="change(39, -1)">-</button>
-            <span id="q39">0</span>
-            <button type="button" onclick="change(39, 1)">+</button>
-          </div>
-        </div>
+        <!-- Cart rows are made by JavaScript (see script below) -->
+        <div id="cartRows"></div>
 
         <div class="cart-total"><span>Total</span><span id="total">Rs. 0</span></div>
 
@@ -940,6 +501,29 @@
       qty.push(0);
     }
 
+    // Item names (same order as the prices above)
+    var names = [
+      "Sourdough Loaf", "Multigrain Bread", "French Baguette", "Dinner Rolls (6)", "Chicken Patties", "Cheese Quiche",
+      "Chocolate Fudge Cake", "Red Velvet Cake", "Strawberry Cheesecake", "Butter Croissant", "Cinnamon Roll", "Fudge Brownie", "Choco Chip Cookies (4)", "Vanilla Cupcake",
+      "Zinger Burger", "Club Sandwich", "Chicken Wrap", "Chicken Tikka Pizza", "Fajita Pizza", "Alfredo Pasta", "Crispy Fries", "Chicken Nuggets (6)",
+      "Chicken Biryani", "Chicken Karahi (Half)", "Grilled Chicken Platter", "Halwa Puri", "Pancakes with Honey", "Omelette with Toast", "Caesar Salad", "Coleslaw",
+      "Ice Cream Sundae", "Waffle with Ice Cream", "Kulfi", "Firni", "Cappuccino", "Cold Coffee", "Fresh Lemonade", "Mint Margarita", "Hot Chocolate", "Mango Shake"
+    ];
+
+    // Make one hidden cart row for every item
+    var rows = "";
+    for (var i = 0; i < names.length; i++) {
+      rows += '<div class="cart-row" id="row' + i + '" style="display: none;">';
+      rows += '<div><div class="name">' + names[i] + '</div>';
+      rows += '<div class="sub" id="sub' + i + '">Rs. 0</div></div>';
+      rows += '<div class="qty">';
+      rows += '<button type="button" onclick="change(' + i + ', -1)">-</button>';
+      rows += '<span id="q' + i + '">0</span>';
+      rows += '<button type="button" onclick="change(' + i + ', 1)">+</button>';
+      rows += '</div></div>';
+    }
+    document.getElementById("cartRows").innerHTML = rows;
+
     // Titles of the 5 categories
     var titles = ["Bakery - Breads & Savoury", "Bakery - Cakes & Sweets", "Restaurant - Fast Food, Pizza & Pasta", "Restaurant - Main Course, Breakfast & Salads", "Restaurant - Desserts & Drinks"];
 
@@ -949,6 +533,13 @@
         document.getElementById("cat" + i).style.display = "none";
       }
       document.getElementById("cat" + n).style.display = "grid";
+
+      // Highlight the clicked category button
+      var buttons = document.getElementById("categoryButtons").getElementsByTagName("button");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("selected");
+      }
+      buttons[n].classList.add("selected");
       document.getElementById("catTitle").innerHTML = titles[n];
     }
 
