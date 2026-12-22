@@ -401,3 +401,8 @@ footer {
 #categoryButtons .btn:hover {
   background-color: #6b4024;
 }
+
+/* Selected category button */
+.btn.selected {
+  background-color: #4a2c18;
+}
