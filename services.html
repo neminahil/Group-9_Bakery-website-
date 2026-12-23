@@ -46,36 +46,116 @@
         <p>Bakery items for events and gatherings.</p>
       </div>
 
+
+      <div class="item-card">
+        <div class="emoji">💍</div>
+        <h3>Wedding Cakes</h3>
+        <p>Tiered cakes for weddings and engagements.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🎁</div>
+        <h3>Gift Boxes</h3>
+        <p>Cookies, brownies and pastries packed for gifting.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🚚</div>
+        <h3>Home Delivery</h3>
+        <p>Fresh orders brought to your door.</p>
+      </div>
+
     </section>
+
+    <section class="section-divider">
+      <h2>How to Order</h2>
+    <div class="menu-grid">
+      <div class="item-card">
+        <div class="emoji">📝</div>
+        <h3>1. Choose</h3>
+        <p>Pick your items and decide the date you need them.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">📞</div>
+        <h3>2. Place Your Order</h3>
+        <p>Order online and give us your name, number and address.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🥐</div>
+        <h3>3. Enjoy</h3>
+        <p>We bake it fresh and deliver it to you.</p>
+      </div>
     </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Custom Cake Prices</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr><th>Cake Size</th><th>Serves</th><th>Starting Price</th><th>Order Before</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1 Pound</td><td>4 to 6 people</td><td><span class="price">Rs. 1,400</span></td><td><span class="badge badge-stock">1 day</span></td></tr>
+          <tr><td>2 Pounds</td><td>8 to 12 people</td><td><span class="price">Rs. 2,600</span></td><td><span class="badge badge-stock">1 day</span></td></tr>
+          <tr><td>4 Pounds</td><td>18 to 24 people</td><td><span class="price">Rs. 5,000</span></td><td><span class="badge badge-preorder">3 days</span></td></tr>
+          <tr><td>Tiered Cake</td><td>40 or more people</td><td><span class="price">Rs. 12,000</span></td><td><span class="badge badge-preorder">7 days</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Catering Packages</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr><th>Package</th><th>Includes</th><th>Guests</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Tea Party</strong></td><td>Patties, tea cakes and cookies</td><td>10</td><td><span class="price">Rs. 4,500</span></td></tr>
+          <tr><td><strong>Office Treat</strong></td><td>Sandwiches, croissants and brownies</td><td>25</td><td><span class="price">Rs. 12,000</span></td></tr>
+          <tr><td><strong>Grand Event</strong></td><td>Savoury items, desserts and a custom cake</td><td>50</td><td><span class="price">Rs. 28,000</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Common Questions</h2>
+    <div class="menu-grid">
+      <div class="item-card">
+        <div class="emoji">🎨</div>
+        <h3>Can I choose my own design?</h3>
+        <p>Yes. Share your idea, colours and message when you order.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">⏰</div>
+        <h3>How early should I order?</h3>
+        <p>At least 1 day for small cakes and 7 days for tiered cakes.</p>
+      </div>
+
+      <div class="item-card">
+        <div class="emoji">🥚</div>
+        <h3>Do you make eggless cakes?</h3>
+        <p>Yes, just ask for it when you place your order.</p>
+      </div>
+    </div>
+    </section>
+
+    <section class="section-divider">
+      <h2>Ready to Order?</h2>
+      <p>Visit our order page and we will start baking.</p>
+      <a href="form.html" class="btn" style="display: inline-block; text-decoration: none;">Order Online</a>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Crunchy chrunch Bakery and Restauran | Web Technologies Group Project</p>
+    <p>&copy; 2026 Crunchy chrunch Bakery and Restaurant | Web Technologies Group Project</p>
   </footer>
-
-  <script>
-    // Fills the voucher card with the details typed in the form
-    document.getElementById("voucherForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      var to = document.getElementById("vTo").value;
-      var from = document.getElementById("vFrom").value;
-      var amount = document.getElementById("vAmount").value;
-      var message = document.getElementById("vMessage").value;
-
-      // random 4 digit code (1000 to 9999)
-      var code = Math.floor(1000 + Math.random() * 9000);
-
-      document.getElementById("cardTo").textContent = to;
-      document.getElementById("cardFrom").textContent = from;
-      document.getElementById("cardAmount").textContent = "Rs. " + amount;
-      document.getElementById("cardCode").textContent = code;
-      if (message.trim() != "") {
-        document.getElementById("cardMessage").textContent = message;
-      }
-    });
-  </script>
 
 </body>
 </html>
